@@ -43,13 +43,19 @@
 
   /* ── NAV ── */
   nav {
-    position: fixed; top: 30px; left: 0; right: 0;
-    display: flex; justify-content: space-between; align-items: center;
+    position: fixed;
+    top: 30px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 22px 60px;
     z-index: 100;
-    mix-blend-mode: normal;
+    background: rgba(245,241,236,0.96);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0,0,0,0.06);
   }
-  nav.scrolled { background: rgba(245,241,236,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(0,0,0,0.06); }
   .logo {
     font-family: 'Cormorant Garamond', serif;
     font-size: 28px; font-weight: 400;
@@ -393,18 +399,23 @@
     letter-spacing: 3px;
     text-transform: uppercase;
     animation: demoMarquee 22s linear infinite;
+    display: inline-flex;
+    padding-right: 100px;
+    min-width: max-content;
   }
 
   @keyframes demoMarquee {
     from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
+    to { transform: translateX(-33.333%); }
   }
 </style>
 </head>
 <body>
 <div class="demo-bar">
   <div class="demo-track">
-    THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA •
+    THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • &nbsp;&nbsp;&nbsp;
+    THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • &nbsp;&nbsp;&nbsp;
+    THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA • THIS IS A DEMO WEBSITE • PROPERTY OF THE COVIRA •
   </div>
 </div>
 
@@ -454,7 +465,7 @@
   <div class="section-eyebrow">01 — Couture</div>
   <div class="couture-header">
     <h2>Designed to<br>be <em>remembered.</em></h2>
-    <p>Each piece is crafted with intention — for the woman who moves through the world with quiet confidence and rare taste.</p>
+    <p>Each piece is crafted with intention — for individuals who move through the world with quiet confidence and an eye for the extraordinary.</p>
   </div>
   <div class="couture-grid">
     <div class="couture-card">
@@ -473,6 +484,11 @@
       <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=1200" alt="Signature Designs">
       <div class="card-label"><h3>Signature Designs</h3><p>Crafted with precision</p></div>
     </div>
+  </div>
+  <div style="display:flex; justify-content:center; margin-top:70px;">
+    <a href="#" style="text-decoration:none; color:var(--black); border:1px solid var(--gold); padding:14px 32px; letter-spacing:2px; text-transform:uppercase; font-size:11px; transition:all .3s ease;">
+      View Full Collection →
+    </a>
   </div>
 </section>
 
