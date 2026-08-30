@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — Mitraa Café & Couture</title>
+<link rel="icon" href="images/logo.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="checkout-header">
+  <div class="wrap">
+    <a href="index.html" class="checkout-logo">
+      <img src="images/logo.webp" alt="Mitraa Café & Couture">
+      <span>mitraa</span>
+    </a>
+    <div class="secure-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+      Secure checkout
+    </div>
+  </div>
+</header>
+
+<div class="checkout-layout" id="checkoutLayout">
+
+  <div class="checkout-form-col">
+    <div class="demo-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><line x1="12" y1="8" x2="12" y2="13"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      <span>This is a demonstration store. Every field below works, but payment is disabled — the <strong>Pay now</strong> button will not charge you.</span>
+    </div>
+
+    <form id="checkoutForm" novalidate>
+      <div class="co-section">
+        <div class="co-section-head">
+          <h2>Contact</h2>
+          <a href="index.html">Have an account? Log in</a>
+        </div>
+        <div class="field-row">
+          <div class="field" data-field="email">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required>
+            <span class="err">Enter a valid email address</span>
+          </div>
+        </div>
+        <label style="display:flex;gap:8px;align-items:center;font-size:0.85rem;color:#6d655a;">
+          <input type="checkbox" style="width:auto;"> Email me with news and offers
+        </label>
+      </div>
+
+      <div class="co-section">
+        <h2>Delivery</h2>
+        <div class="field-row">
+          <div class="field" data-field="country">
+            <label for="country">Country / Region</label>
+            <select id="country">
+              <option>India</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row two">
+          <div class="field" data-field="fname">
+            <label for="fname">First name</label>
+            <input type="text" id="fname" required>
+            <span class="err">Required</span>
+          </div>
+          <div class="field" data-field="lname">
+            <label for="lname">Last name</label>
+            <input type="text" id="lname" required>
+            <span class="err">Required</span>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field" data-field="address">
+            <label for="address">Address</label>
+            <input type="text" id="address" placeholder="Flat, house no., building, apartment" required>
+            <span class="err">Required</span>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field" data-field="apt">
+            <label for="apt">Apartment, suite, etc. (optional)</label>
+            <input type="text" id="apt">
+          </div>
+        </div>
+        <div class="field-row three">
+          <div class="field" data-field="city">
+            <label for="city">City</label>
+            <input type="text" id="city" required>
+            <span class="err">Required</span>
+          </div>
+          <div class="field" data-field="state">
+            <label for="state">State</label>
+            <select id="state" required>
+              <option value="">Select</option>
+              <option>Rajasthan</option>
+              <option>Delhi</option>
+              <option>Maharashtra</option>
+              <option>Karnataka</option>
+              <option>Tamil Nadu</option>
+              <option>Uttar Pradesh</option>
+              <option>West Bengal</option>
+              <option>Gujarat</option>
+              <option>Telangana</option>
+              <option>Punjab</option>
+            </select>
+            <span class="err">Required</span>
+          </div>
+          <div class="field" data-field="pin">
+            <label for="pin">PIN code</label>
+            <input type="text" id="pin" inputmode="numeric" maxlength="6" required>
+            <span class="err">6 digits</span>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field" data-field="phone">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" placeholder="For delivery updates" required>
+            <span class="err">Required</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="co-section">
+        <h2>Shipping method</h2>
+        <div class="ship-option">
+          <div class="left">
+            <input type="radio" name="ship" checked style="width:auto;">
+            <span id="shipLabel">Standard Shipping</span>
+          </div>
+          <strong id="shipPrice">Free</strong>
+        </div>
+      </div>
+
+      <div class="co-section">
+        <h2>Payment</h2>
+        <p style="font-size:0.82rem;color:#8a8377;margin:-8px 0 14px;">All transactions are secure and encrypted.</p>
+        <div class="pay-box">
+          <div class="pay-head">
+            <span>Credit / debit card</span>
+            <span>💳 VISA · MC · RuPay</span>
+          </div>
+          <div class="pay-body">
+            <div class="field">
+              <label for="cardNumber">Card number</label>
+              <input type="text" id="cardNumber" placeholder="1234 1234 1234 1234" inputmode="numeric" maxlength="19">
+            </div>
+            <div class="field-row two">
+              <div class="field">
+                <label for="cardExpiry">Expiry date (MM / YY)</label>
+                <input type="text" id="cardExpiry" placeholder="MM / YY">
+              </div>
+              <div class="field">
+                <label for="cardCvv">Security code</label>
+                <input type="text" id="cardCvv" placeholder="CVC" inputmode="numeric" maxlength="4">
+              </div>
+            </div>
+            <div class="field">
+              <label for="cardName">Name on card</label>
+              <input type="text" id="cardName">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="co-section">
+        <h2>Billing address</h2>
+        <label style="display:flex;gap:8px;align-items:center;font-size:0.9rem;">
+          <input type="checkbox" id="sameAsShip" checked style="width:auto;"> Same as shipping address
+        </label>
+      </div>
+
+      <button type="submit" class="btn btn-gold btn-block" id="payBtn" disabled title="Payments are disabled in this demo store">
+        Pay now — this is a demo store
+      </button>
+      <p style="font-size:0.78rem;color:#8a8377;margin-top:12px;">Your info is safe with us. Payment is disabled on this demonstration site, so no order will be placed.</p>
+    </form>
+  </div>
+
+  <div class="checkout-summary-col">
+    <div class="checkout-summary-inner" id="summaryInner"></div>
+  </div>
+
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+  <span></span>
+</div>
+
+<script src="products.js"></script>
+<script>
+  const CART_KEY = "mitraa_cart";
+  function getCart(){ try{ return JSON.parse(localStorage.getItem(CART_KEY)) || []; } catch(e){ return []; } }
+
+  const cart = getCart();
+  const summaryEl = document.getElementById("summaryInner");
+  const FREE_SHIP_THRESHOLD = 2999;
+  const SHIP_COST = 149;
+
+  function renderSummary(){
+    if (cart.length === 0){
+      summaryEl.innerHTML = `
+        <p style="font-size:0.95rem;color:#6d655a;margin-bottom:16px;">Your bag is empty.</p>
+        <a href="index.html" class="btn btn-outline btn-block">Continue shopping</a>
+      `;
+      document.getElementById("payBtn").disabled = true;
+      return;
+    }
+    const subtotal = cart.reduce((sum, l) => sum + (getProduct(l.id)?.price || 0) * l.qty, 0);
+    const shipping = subtotal >= FREE_SHIP_THRESHOLD ? 0 : SHIP_COST;
+    const total = subtotal + shipping;
+
+    document.getElementById("shipPrice").textContent = shipping === 0 ? "Free" : formatINR(shipping);
+
+    summaryEl.innerHTML = `
+      <div id="summaryLines">
+        ${cart.map(l => {
+          const p = getProduct(l.id);
+          return `<div class="summary-line">
+            <img src="${p.images[0]}" alt="${p.name}">
+            <div class="info">
+              <div class="name">${p.name}</div>
+              <div class="meta">${l.color} · ${l.size}</div>
+              <div class="qty-badge">Qty ${l.qty}</div>
+            </div>
+            <div class="amt">${formatINR(p.price * l.qty)}</div>
+          </div>`;
+        }).join("")}
+      </div>
+
+      <div style="display:flex;gap:8px;margin-bottom:6px;">
+        <input type="text" id="discountCode" placeholder="Discount code" style="flex:1;padding:12px 14px;border:1px solid var(--taupe-line);border-radius:var(--radius);font-size:0.88rem;">
+        <button type="button" id="applyDiscount" class="btn btn-outline" style="padding:0 18px;">Apply</button>
+      </div>
+      <p id="discountMsg" style="font-size:0.78rem;color:#8a8377;min-height:1.2em;margin:0 0 18px;"></p>
+
+      <div class="summary-rows">
+        <div class="row"><span class="muted">Subtotal · ${cart.reduce((n,l)=>n+l.qty,0)} item${cart.reduce((n,l)=>n+l.qty,0)>1?"s":""}</span><span>${formatINR(subtotal)}</span></div>
+        <div class="row"><span class="muted">Shipping</span><span>${shipping === 0 ? "Free" : formatINR(shipping)}</span></div>
+      </div>
+      <div class="summary-total">
+        <span>Total</span>
+        <span class="amt">${formatINR(total)}</span>
+      </div>
+    `;
+
+    document.getElementById("applyDiscount").addEventListener("click", () => {
+      const code = document.getElementById("discountCode").value.trim();
+      const msg = document.getElementById("discountMsg");
+      msg.textContent = code ? `"${code}" isn't a valid discount code.` : "Enter a discount code first.";
+      msg.style.color = "#b3352c";
+    });
+  }
+  renderSummary();
+
+  /* Basic field validation feedback (Pay stays disabled regardless) */
+  const form = document.getElementById("checkoutForm");
+  form.addEventListener("submit", (e) => e.preventDefault());
+  form.querySelectorAll("input[required], select[required]").forEach(input => {
+    input.addEventListener("blur", () => {
+      const wrap = input.closest(".field");
+      if (!wrap) return;
+      const valid = input.checkValidity() && input.value.trim() !== "";
+      wrap.classList.toggle("invalid", !valid);
+    });
+  });
+
+  const sameAsShip = document.getElementById("sameAsShip");
+</script>
+</body>
+</html>

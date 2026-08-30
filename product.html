@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Product — Mitraa Café & Couture</title>
+<link rel="icon" href="images/logo.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a href="index.html" class="brand">
+      <img src="images/logo.webp" alt="Mitraa Café & Couture">
+      <span class="brand-text"><span class="name">mitraa</span><span class="tag">Café &amp; Couture</span></span>
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <ul>
+        <li><a class="nav-link" href="index.html">Home</a></li>
+        <li><a class="nav-link" href="index.html?category=all#shop">Shop</a></li>
+        <li class="has-dropdown">
+          <a class="nav-link dropdown-toggle" href="index.html?category=all#shop">Collections
+            <svg viewBox="0 0 10 6" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M1 1l4 4 4-4"/></svg>
+          </a>
+          <div class="dropdown-panel">
+            <a href="index.html?category=Men#shop">Men</a>
+            <a href="index.html?category=Women#shop">Women</a>
+            <a href="index.html?category=Shoes#shop">Shoes</a>
+            <a href="index.html?category=Accessories#shop">Accessories</a>
+          </div>
+        </li>
+        <li><a class="nav-link" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="cartToggle" aria-label="Open bag">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-count">0</span>
+      </button>
+    </div>
+  </div>
+  <div class="search-bar" id="searchBar">
+    <div class="wrap"><input id="searchInput" type="text" placeholder="Search products, categories…"></div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap breadcrumb" id="breadcrumb"></div>
+
+  <section class="product-page wrap" id="productPage"></section>
+
+  <section class="section" id="related">
+    <div class="wrap">
+      <div class="section-head"><h2>You may also like</h2></div>
+      <div class="product-grid" id="relatedGrid"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="newsletter">
+      <div>
+        <h3>Join the club</h3>
+        <p>Get exclusive deals and early access to new products.</p>
+      </div>
+      <div>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Email address" required>
+          <button type="submit" aria-label="Subscribe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </button>
+        </form>
+        <p class="newsletter-msg" id="newsletterMsg"></p>
+      </div>
+    </div>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="images/logo.webp" alt="Mitraa Café & Couture">
+        <p>Considered everyday fashion, curated in small batches out of Jaipur, for people who notice the details.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <ul>
+          <li><a href="index.html?category=Men#shop">Men</a></li>
+          <li><a href="index.html?category=Women#shop">Women</a></li>
+          <li><a href="index.html?category=Shoes#shop">Shoes</a></li>
+          <li><a href="index.html?category=Accessories#shop">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <ul>
+          <li><a href="index.html#contact">Shipping &amp; returns</a></li>
+          <li><a href="index.html#contact">Size guide</a></li>
+          <li><a href="index.html#contact">Track order</a></li>
+          <li><a href="index.html#contact">FAQs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <ul>
+          <li><a href="mailto:hello@mitraa.co.in">hello@mitraa.co.in</a></li>
+          <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+          <li><a href="index.html#contact">Jaipur, Rajasthan, India</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Mitraa Café &amp; Couture. All rights reserved.</span>
+      <div class="social-icons">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 8h-2a2 2 0 0 0-2 2v12M9 13h4"/><path d="M15 3H9a6 6 0 0 0-6 6v6a6 6 0 0 0 6 6h6a6 6 0 0 0 6-6V9a6 6 0 0 0-6-6z"/></svg></a>
+        <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M9 18c1-3 1.5-6 1.5-8a2.5 2.5 0 0 1 5 0c0 1.5-1 3-2.5 3"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-drawer-head">
+    <h3>Your Bag</h3>
+    <button class="icon-btn" id="cartClose" aria-label="Close bag">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><line x1="5" y1="5" x2="19" y2="19"/><line x1="19" y1="5" x2="5" y2="19"/></svg>
+    </button>
+  </div>
+  <div class="cart-drawer-body" id="cartDrawerBody"></div>
+  <div class="cart-drawer-foot" id="cartDrawerFoot"></div>
+</div>
+
+<div class="toast" id="toast">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+  <span></span>
+</div>
+
+<script src="products.js"></script>
+<script src="script.js"></script>
+<script>
+  const params = new URLSearchParams(location.search);
+  const product = getProduct(params.get("id")) || PRODUCTS[0];
+  let selectedColor = product.colors[0];
+  let selectedSize = product.sizes[0];
+  let qty = 1;
+
+  document.getElementById("pageTitle").textContent = `${product.name} — Mitraa Café & Couture`;
+
+  document.getElementById("breadcrumb").innerHTML =
+    `<a href="index.html">Home</a> / <a href="index.html?category=${product.category}#shop">${product.category}</a> / <span>${product.name}</span>`;
+
+  function galleryHTML(){
+    return product.images.map((src, i) =>
+      `<img src="${src}" alt="${product.name} — view ${i + 1}">`
+    ).join("");
+  }
+
+  function renderPanel(){
+    const savePct = product.compareAt ? Math.round(100 - (product.price / product.compareAt) * 100) : 0;
+    document.getElementById("productPage").innerHTML = `
+      <div class="product-gallery">${galleryHTML()}</div>
+      <div class="product-panel">
+        <div class="cat">${product.category}</div>
+        <h1>${product.name}</h1>
+        <div class="p-price">
+          <span>${formatINR(product.price)}</span>
+          ${product.compareAt ? `<span class="compare">${formatINR(product.compareAt)}</span><span class="save">Save ${savePct}%</span>` : ""}
+        </div>
+
+        <div class="option-group">
+          <div class="option-label">Colour <b id="colorLabel">${selectedColor}</b></div>
+          <div class="swatch-row" id="colorRow">
+            ${product.colors.map(c => `<button type="button" class="swatch${c === selectedColor ? " active" : ""}" data-color="${c}">${c}</button>`).join("")}
+          </div>
+        </div>
+
+        <div class="option-group">
+          <div class="option-label">Size <b id="sizeLabel">${selectedSize}</b></div>
+          <div class="size-row" id="sizeRow">
+            ${product.sizes.map(s => `<button type="button" class="size-btn${s === selectedSize ? " active" : ""}" data-size="${s}">${s}</button>`).join("")}
+          </div>
+        </div>
+
+        <div class="option-group">
+          <div class="option-label">Quantity</div>
+          <div class="qty-row">
+            <div class="qty-stepper">
+              <button type="button" id="qtyMinus" aria-label="Decrease quantity">&minus;</button>
+              <span id="qtyValue">1</span>
+              <button type="button" id="qtyPlus" aria-label="Increase quantity">&plus;</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stock-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+          In stock, ready to ship
+        </div>
+
+        <div class="product-actions">
+          <button class="btn btn-outline btn-block" id="addToCartBtn">Add to cart</button>
+          <button class="btn btn-gold btn-block" id="buyNowBtn">Buy it now</button>
+        </div>
+
+        <p class="p-desc">${product.description}</p>
+
+        <details class="p-accordion" open>
+          <summary>Product details</summary>
+          <ul>${product.details.map(d => `<li>${d}</li>`).join("")}</ul>
+        </details>
+        <details class="p-accordion">
+          <summary>Shipping &amp; returns</summary>
+          <ul>
+            <li>Free shipping on orders over ₹2,999</li>
+            <li>Dispatched within 2–3 business days</li>
+            <li>7-day easy exchange from delivery</li>
+          </ul>
+        </details>
+      </div>
+    `;
+
+    document.querySelectorAll("#colorRow .swatch").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedColor = btn.dataset.color;
+        document.querySelectorAll("#colorRow .swatch").forEach(b => b.classList.toggle("active", b === btn));
+        document.getElementById("colorLabel").textContent = selectedColor;
+      });
+    });
+    document.querySelectorAll("#sizeRow .size-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedSize = btn.dataset.size;
+        document.querySelectorAll("#sizeRow .size-btn").forEach(b => b.classList.toggle("active", b === btn));
+        document.getElementById("sizeLabel").textContent = selectedSize;
+      });
+    });
+    document.getElementById("qtyMinus").addEventListener("click", () => {
+      qty = Math.max(1, qty - 1);
+      document.getElementById("qtyValue").textContent = qty;
+    });
+    document.getElementById("qtyPlus").addEventListener("click", () => {
+      qty = qty + 1;
+      document.getElementById("qtyValue").textContent = qty;
+    });
+    document.getElementById("addToCartBtn").addEventListener("click", () => {
+      addToCart(product.id, qty, selectedSize, selectedColor);
+    });
+    document.getElementById("buyNowBtn").addEventListener("click", () => {
+      setCartToSingle(product.id, qty, selectedSize, selectedColor);
+      location.href = "checkout.html";
+    });
+  }
+
+  function renderRelated(){
+    document.getElementById("relatedGrid").innerHTML =
+      relatedProducts(product, 4).map(productCardHTML).join("");
+  }
+
+  renderPanel();
+  renderRelated();
+  window.scrollTo(0, 0);
+</script>
+</body>
+</html>
